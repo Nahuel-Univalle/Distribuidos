@@ -1,0 +1,3 @@
+node_modules/
+credentials/firebase-admin.json
+.env
